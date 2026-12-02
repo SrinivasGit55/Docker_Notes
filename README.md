@@ -1,12 +1,13 @@
 # Docker Notes
 
-This repository contains my Docker learning notes, organized day by day. The notes cover fundamentals, image creation, persistent storage, multi-container applications, orchestration, deployment workflows, networking, resource management, and supporting tools.
+This repository contains my Docker learning notes, organized day by day. The notes cover fundamentals, architecture, installation, images and containers, persistent storage, multi-container applications, orchestration, deployment workflows, networking, resource management, and supporting tools.
 
 ## Day-wise Notes
 
 | Day | Topics | Notes |
 |---|---|---|
 | Day 1 | Introduction, architecture, installation, images and containers | [Docker Day 1](Docker-Day-1-Notes.md) |
+| Day 2 | Docker images, Dockerfile, image building, build context and cache | [Docker Day 2](Day_2-Notes.md) |
 
 ## Learning Approach
 
